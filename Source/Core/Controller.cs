@@ -12,9 +12,9 @@ namespace Planets.Core
     /// Main mod entry point for Realistic Planets.
     /// Responsibilities:
     /// - Apply Harmony patches at startup
-    /// - Load and store ModSettings instance for global access
+    /// - Load and store PlanetsSettings instance for global access
     /// - Provide debug mode property for other systems
-    /// - Delegate Settings UI rendering to ModSettings class
+    /// - Delegate Settings UI rendering to PlanetsSettings class
     /// </summary>
     public class Controller : Mod
     {
@@ -28,7 +28,7 @@ namespace Planets.Core
         /// Global reference to mod settings. Set in constructor.
         /// Other systems read from this to check user configuration.
         /// </summary>
-        public static ModSettings Settings;
+        public static PlanetsSettings Settings;
 
         // Source switches. Change them here. They are not player settings.
         // DebugEnabled, below, is the mod's Debug Mode setting. It is not RimWorld Dev Mode.
@@ -80,15 +80,15 @@ namespace Planets.Core
         
         /// <summary>
         /// Constructor called when mod loads.
-        /// Applies Harmony patches and loads ModSettings instance.
+        /// Applies Harmony patches and loads PlanetsSettings instance.
         /// </summary>
         public Controller(ModContentPack content) : base(content)
         {
             Instance = this;
-            const string Id = "rimworld.mod.koth.realisticplanets";
+            const string Id = "rimworld.mod.koth.realisticplanets2";
 
             // Load mod settings first so patches can read configuration in Prepare()
-            Settings = GetSettings<ModSettings>();
+            Settings = GetSettings<PlanetsSettings>();
             
             _harmony = new Harmony(Id);
             
@@ -122,7 +122,7 @@ namespace Planets.Core
         
         /// <summary>
         /// RimWorld calls this to render the Settings dialog.
-        /// Delegates to ModSettings.DoSettingsWindowContents().
+        /// Delegates to PlanetsSettings.DoSettingsWindowContents().
         /// </summary>
         public override void DoSettingsWindowContents(Rect canvas)
         {

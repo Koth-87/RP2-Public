@@ -23,7 +23,7 @@ namespace MapModeFramework
         private const string ModsCategoryId = "Mods";
 
         /// <summary>Package ID of this mod (RP2). Modes from other mods go in the Mods dropdown.</summary>
-        private static readonly string OurPackageId = "koth.RealisticPlanets2";
+        private static readonly string OurPackageId = "Koth.RealisticPlanets2";
 
         private float curBaseX;
         private float curBaseY;

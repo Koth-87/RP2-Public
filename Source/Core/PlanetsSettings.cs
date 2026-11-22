@@ -21,7 +21,7 @@ namespace Planets.Core
     /// Each tab delegates to its configuration object via RenderUI(Rect); Main tab keeps display settings inline.
     /// Biome configuration is handled per-world via Dialog_AdvancedBiomes (World Creation > Advanced Climate > Biomes).
     /// </summary>
-    public class ModSettings : Verse.ModSettings
+    public class PlanetsSettings : Verse.ModSettings
     {
         // ========== CONFIGURATION OBJECTS ==========
 

@@ -219,7 +219,7 @@ namespace Planets.Patches.Biomes
             try
             {
                 RPLog.Debug(BiomeWorkerRedirectPatch.GetDiagnosticInfo());
-                var harmony = new Harmony("rimworld.mod.koth.realisticplanets");
+                var harmony = new Harmony("rimworld.mod.koth.realisticplanets2");
                 bool workerGetterPatched = harmony.GetPatchedMethods()
                     .Any(m => m.DeclaringType == typeof(BiomeDef) && m.Name == "get_Worker");
 

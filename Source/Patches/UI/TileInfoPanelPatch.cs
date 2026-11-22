@@ -14,7 +14,7 @@ namespace Planets.Patches.UI
     /// <summary>
     /// Adds optional information to the world tile inspector.
     /// 
-    /// Controlled by ModSettings toggles:
+    /// Controlled by PlanetsSettings toggles:
     /// - showStoneTypes: Display stone types present in the tile
     /// - showGrowingPeriod: Display outdoor growing period (quadrums)
     /// - showDiseaseFrequency: Display average disease frequency

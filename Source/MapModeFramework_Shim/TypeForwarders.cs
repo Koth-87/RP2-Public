@@ -2,7 +2,7 @@ using System.Runtime.CompilerServices;
 using MapModeFramework;
 
 // Forward types that external mods expect to find in MapModeFramework.dll
-// to their implementation in Realistic_Planets_2.dll
+// to their implementation in RealisticPlanets2.dll
 
 // Core and Components
 [assembly: TypeForwardedTo(typeof(Core))]

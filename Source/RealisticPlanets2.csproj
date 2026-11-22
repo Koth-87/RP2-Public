@@ -4,7 +4,7 @@
     <TargetFramework>net48</TargetFramework>
     <OutputType>Library</OutputType>
     <RootNamespace>Planets</RootNamespace>
-    <AssemblyName>Realistic_Planets_2</AssemblyName>
+    <AssemblyName>RealisticPlanets2</AssemblyName>
     <OutputPath>..\1.6\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <DebugType>none</DebugType>

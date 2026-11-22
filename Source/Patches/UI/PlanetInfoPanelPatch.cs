@@ -156,7 +156,7 @@ namespace Planets.Patches.UI
                 var constructorPatch = worldbuilderAssembly.GetType("Worldbuilder.WITab_Planet_Constructor_Patch");
                 if (patchType == null && constructorPatch == null) return;
 
-                var harmony = new Harmony("Planets.WorldbuilderButtonTranspiler");
+                var harmony = new Harmony("rimworld.mod.koth.realisticplanets2");
 
                 var transpiler = new HarmonyMethod(typeof(WorldbuilderButtonTranspiler), nameof(Transpiler));
                 if (patchType != null)
